@@ -51,26 +51,26 @@ pip install git+https://github.com/gengshan-y/gsplat-dev.git
 
 ## Data
 
-We provide two ways to obtain data: download our preprocessed data ([dna-0121_02.zip](https://www.dropbox.com/scl/fi/0z4kgnjtb7ka7ipzlwz9u/dna-0121_02.zip?rlkey=x5j3z2hb7f89nr2fa1mskxz88&st=3ztylftg&dl=0)), or process your own data following the instructions (coming soon!).
+We provide two ways to obtain data: download our preprocessed data ([dna-0121_02.zip](https://drive.usercontent.google.com/download?id=1KecYAPufIE68oxM4UG8MAjAh7rKiyDom&export=download&confirm=t)), or process your own data following the instructions (coming soon!).
 
 <details><summary>Expand to download preprocessed data for sequences in the paper:</summary><p>
 
 Each sequence is about 1.7 GB compressed and 2.3GB uncompressed.
 
-  - [dna-0008_01.zip](https://www.dropbox.com/scl/fi/26u5tpytneortyma54ahj/dna-0008_01.zip?rlkey=jsqnfdcspg9hbhpchnejb2nip&st=d0os9185&dl=0)
-  - [dna-0047_01.zip](https://www.dropbox.com/scl/fi/dex3kjruajsw2opvpzjrn/dna-0047_01.zip?rlkey=6wj2wvv2lyhqfzf2f3kkie6lw&st=srv0ogf4&dl=0)
-  - [dna-0047_12.zip](https://www.dropbox.com/scl/fi/ptidz11xzzoq34sjj47ps/dna-0047_12.zip?rlkey=g9jpyrw4y2w9mzzewfcqzb7oj&st=71x62tcc&dl=0)
-  - [dna-0102_02.zip](https://www.dropbox.com/scl/fi/s30yuw0wk89axalzssrr8/dna-0102_02.zip?rlkey=nu8ayw7i254pmkdj4ba77ls95&st=0yap116n&dl=0)
-  - [dna-0113_06.zip](https://www.dropbox.com/scl/fi/ato5i81iwhhfmeuvlg3om/dna-0113_06.zip?rlkey=8c6h95u5475bffdsvpct1ja0j&st=w9isxpp5&dl=0)
-  - [dna-0121_02.zip](https://www.dropbox.com/scl/fi/0z4kgnjtb7ka7ipzlwz9u/dna-0121_02.zip?rlkey=x5j3z2hb7f89nr2fa1mskxz88&st=3ztylftg&dl=0)
-  - [dna-0123_02.zip](https://www.dropbox.com/scl/fi/66gn6busvbormdw0xipw4/dna-0123_02.zip?rlkey=l0y67vb7m9fvgb0ipu05f9a5s&st=2hhclv20&dl=0)
-  - [dna-0128_04.zip](https://www.dropbox.com/scl/fi/ncgo6z0vkreedfytordfn/dna-0128_04.zip?rlkey=kl0k3k49ie0noahlewwvun3vx&st=bnlnm8mv&dl=0)
-  - [dna-0133_07.zip](https://www.dropbox.com/scl/fi/i2p4z37zy2jowobmt33ll/dna-0133_07.zip?rlkey=qh04g4c6it64godm1onpiacwu&st=vyn4jhjb&dl=0)
-  - [dna-0152_01.zip](https://www.dropbox.com/scl/fi/1u3bcw7zrcbe4vtef2ix8/dna-0152_01.zip?rlkey=tqpq6al5w8qzuo3trk1l911sh&st=xko4x2i3&dl=0)
-  - [dna-0166_04.zip](https://www.dropbox.com/scl/fi/ptrmoai1oer25xp4gpchx/dna-0166_04.zip?rlkey=j67349da0ahwud3he83jv1xa3&st=c9ososo9&dl=0)
-  - [dna-0188_02.zip](https://www.dropbox.com/scl/fi/un8jihizntmto71bk95p4/dna-0188_02.zip?rlkey=ljo9qc6eminpml5zrttcvlgt8&st=hvnoj19v&dl=0)
-  - [dna-0206_04.zip](https://www.dropbox.com/scl/fi/747ditofwgawkzgd015th/dna-0206_04.zip?rlkey=aaqxazey5d3s2nmko5cxi6vck&st=dvrdegy9&dl=0)
-  - [dna-0239_01.zip](https://www.dropbox.com/scl/fi/pw3mj4coy04zz76b7scku/dna-0239_01.zip?rlkey=9msklwxe57qf09bwqb44stdrl&st=3f5klrn6&dl=0)
+  - [dna-0008_01.zip](https://drive.usercontent.google.com/download?id=1bGvnYltXPF-bVcEk6thbCpvfNZjQKHoi&export=download&confirm=t)
+  - [dna-0047_01.zip](https://drive.usercontent.google.com/download?id=1d7kmMDP0Pgv9DkXWH0q3FfITe3p-5ToC&export=download&confirm=t)
+  - [dna-0047_12.zip](https://drive.usercontent.google.com/download?id=18AwpOckjmW3ljx2Ky8YanjMsw07cvCmY&export=download&confirm=t)
+  - [dna-0102_02.zip](https://drive.usercontent.google.com/download?id=1P3nCujl9cLbncofXs9pd8okLh8fxSJ9o&export=download&confirm=t)
+  - [dna-0113_06.zip](https://drive.usercontent.google.com/download?id=1Nw8ruvU_9xLz3tqBSsPX3Cbt2FgBxlNV&export=download&confirm=t)
+  - [dna-0121_02.zip](https://drive.usercontent.google.com/download?id=1KecYAPufIE68oxM4UG8MAjAh7rKiyDom&export=download&confirm=t)
+  - [dna-0123_02.zip](https://drive.usercontent.google.com/download?id=1WFgsudVtHK44JN4hyX5bACnI_zgR1URo&export=download&confirm=t)
+  - [dna-0128_04.zip](https://drive.usercontent.google.com/download?id=1ZuyYQnq1HWIXqh5594wHU0CYpDg-w6Gu&export=download&confirm=t)
+  - [dna-0133_07.zip](https://drive.usercontent.google.com/download?id=1kGZrYZWDEUdB5yE4j7MwCxjpsM3I31Pv&export=download&confirm=t)
+  - [dna-0152_01.zip](https://drive.usercontent.google.com/download?id=13Bs1txtWXY2G9Z4S8AE8_Ul2TsnSEtbq&export=download&confirm=t)
+  - [dna-0166_04.zip](https://drive.usercontent.google.com/download?id=195ze-pBcCnyDusYyxYpKaEerArMKTtMp&export=download&confirm=t)
+  - [dna-0188_02.zip](https://drive.usercontent.google.com/download?id=1yaDDGGzYVDEI8wmnr1DEsH9qvrjio9SO&export=download&confirm=t)
+  - [dna-0206_04.zip](https://drive.usercontent.google.com/download?id=1j7XXc5HtiNOWG0LTvlSc2bmmnO4m_wmj&export=download&confirm=t)
+  - [dna-0239_01.zip](https://drive.usercontent.google.com/download?id=1erVIUuyI-wRKwY6btdIpoZwLKqtwSuyh&export=download&confirm=t)
 
 </p></details>
 
